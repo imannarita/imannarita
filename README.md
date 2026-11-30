@@ -63,34 +63,47 @@ I love turning ideas into something tangible, experimenting with new technologie
 
 ## 🌱 Currently in Bloom
 
+
+
 <table>
 <tr>
-<td align="center" width="200">
+<td align="center" width="80">
 <br/>
-🌷<br/>
+🌸
+<br/><br/>
+</td>
+<td align="left">
 <strong>Creating</strong>
 <br/>
-<sub>Personal projects</sub>
+Bringing new ideas to life through personal projects.
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+🦋
 <br/><br/>
 </td>
-<td align="center" width="200">
+<td align="left">
+<strong>Learning</strong>
 <br/>
-🦋<br/>
-<strong>Evolving</strong>
+Growing my knowledge and strengthening my web development skills.
+</td>
+</tr>
+<tr>
+<td align="center">
 <br/>
-<sub>Learning new skills</sub>
+✨
 <br/><br/>
 </td>
-<td align="center" width="200">
+<td align="left">
+<strong>Discovering</strong>
 <br/>
-✨<br/>
-<strong>Exploring</strong>
-<br/>
-<sub>New possibilities</sub>
-<br/><br/>
+Finding inspiration in design, technology and the world around me.
 </td>
 </tr>
 </table>
+
 
 *Everything blooms in its own time.*
 
