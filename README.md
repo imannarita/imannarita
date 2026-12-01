@@ -154,8 +154,8 @@ Each one represents a new step in my creative journey.
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=imannarita&show_icons=true&hide_border=true&bg_color=F8F2FA&title_color=927B9E&icon_color=B9A3C9&text_color=69546F&locale=en&border_radius=12" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imannarita&layout=compact&hide_border=true&bg_color=F8F2FA&title_color=927B9E&text_color=69546F&border_radius=12" width="49%" alt="Most used languages" />
+<img src="./profile/stats.svg" width="49%" alt="GitHub statistics" />
+<img src="./profile/top-langs.svg" width="49%" alt="Most used languages" />
 
 <br/><br/>
 
