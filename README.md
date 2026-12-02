@@ -43,13 +43,15 @@
 
 <br/>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- ABOUT -->
 
@@ -69,13 +71,15 @@ Every project is a chance to discover, experiment and grow.
 
 <br/>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- SKILLS -->
 
@@ -112,13 +116,15 @@ Every project is a chance to discover, experiment and grow.
 
 <br/>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- CURRENTLY -->
 
@@ -160,13 +166,15 @@ Every project is a chance to discover, experiment and grow.
     </tr>
 </table>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- PROJECTS -->
 
@@ -192,13 +200,15 @@ Each one represents a new step in my creative journey.
 
 <br/>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- GITHUB -->
 
@@ -221,13 +231,15 @@ Each one represents a new step in my creative journey.
     />
 </p>
 
-<!-- GOLDEN DIVIDER -->
+<!-- BOTANICAL DIVIDER -->
 
-<img
-    src="./assets/sparkles-static.png"
-    width="300"
-    alt=""
-/>
+<p align="center">
+    <img
+        src="./assets/botanical-divider.png"
+        width="300"
+        alt="Botanical divider"
+    />
+</p>
 
 <!-- FINAL NOTE -->
 
