@@ -41,17 +41,12 @@
     alt="Always evolving"
 />
 
-<br/>
-
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- ABOUT -->
 
@@ -69,17 +64,12 @@ Every project is a chance to discover, experiment and grow.
 
 <sub>♡ A curious mind, always looking for inspiration ♡</sub>
 
-<br/>
-
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- SKILLS -->
 
@@ -114,17 +104,12 @@ Every project is a chance to discover, experiment and grow.
 
 <sub>LEARN &nbsp; ✦ &nbsp; EXPLORE &nbsp; ✦ &nbsp; CREATE</sub>
 
-<br/>
-
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- CURRENTLY -->
 
@@ -167,14 +152,11 @@ Every project is a chance to discover, experiment and grow.
 </table>
 
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- PROJECTS -->
 
@@ -198,17 +180,12 @@ Each one represents a new step in my creative journey.
 
 <sub>✿ Every creation begins with an idea ✿</sub>
 
-<br/>
-
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- GITHUB -->
 
@@ -232,14 +209,11 @@ Each one represents a new step in my creative journey.
 </p>
 
 <!-- BOTANICAL DIVIDER -->
-
-<p align="center">
-    <img
-        src="./assets/botanical-divider.png"
-        width="300"
-        alt="Botanical divider"
-    />
-</p>
+<img
+    src="./assets/botanical-divider.png"
+    width="300"
+    alt="Botanical divider"
+/>
 
 <!-- FINAL NOTE -->
 
