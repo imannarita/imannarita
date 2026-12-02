@@ -14,7 +14,7 @@
 *An imaginative mind with a passion for the digital world.*
 
 <img
-    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3500&pause=1200&color=D9B96A&center=true&vCenter=true&width=550&lines=Where+creativity+meets+technology+%E2%9C%A7;Ideas+in+bloom%2C+one+project+at+a+time;Curious+mind.+Creative+soul.+%F0%9F%8C%BB"
+    src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3500&pause=1200&color=94702D&center=true&vCenter=true&width=550&lines=Where+creativity+meets+technology+%E2%9C%A7;Ideas+in+bloom%2C+one+project+at+a+time;Curious+mind.+Creative+soul.+%F0%9F%8C%BB"
     alt="Animated introduction"
 />
 
