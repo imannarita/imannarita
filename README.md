@@ -24,24 +24,22 @@
     alt="Animated introduction"
 />
 
-<sub>✧ DESIGN · CODE · CREATE · REPEAT ✧</sub>
-
-<br/>
-
-<img
-    src="https://img.shields.io/badge/CREATIVE%20MIND-082F34?style=flat-square"
-    alt="Creative mind"
-/>
-<img
-    src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0F5964?style=flat-square"
-    alt="Web development"
-/>
-<img
-    src="https://img.shields.io/badge/ALWAYS%20EVOLVING-BFA678?style=flat-square"
-    alt="Always evolving"
-/>
-
-<br/>
+<p>
+    <sub>✧ DESIGN · CODE · CREATE · REPEAT ✧</sub>
+    <br/>
+    <img
+        src="https://img.shields.io/badge/CREATIVE%20MIND-082F34?style=flat-square"
+        alt="Creative mind"
+    />
+    <img
+        src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0F5964?style=flat-square"
+        alt="Web development"
+    />
+    <img
+        src="https://img.shields.io/badge/ALWAYS%20EVOLVING-BFA678?style=flat-square"
+        alt="Always evolving"
+    />
+</p>
 
 <!-- BOTANICAL DIVIDER -->
 
@@ -68,8 +66,6 @@ Every project is a chance to discover, experiment and grow.
 </p>
 
 <sub>♡ A curious mind, always looking for inspiration ♡</sub>
-
-<br/>
 
 <!-- BOTANICAL DIVIDER -->
 
@@ -110,11 +106,9 @@ Every project is a chance to discover, experiment and grow.
         src="https://img.shields.io/badge/WordPress-082F34?style=for-the-badge&logo=wordpress&logoColor=D9B96A"
         alt="WordPress"
     />
+    <br/>
+    <sub>LEARN &nbsp; ✦ &nbsp; EXPLORE &nbsp; ✦ &nbsp; CREATE</sub>
 </p>
-
-<sub>LEARN &nbsp; ✦ &nbsp; EXPLORE &nbsp; ✦ &nbsp; CREATE</sub>
-
-<br/>
 
 <!-- BOTANICAL DIVIDER -->
 
@@ -187,18 +181,16 @@ designed and developed.
 Each one represents a new step in my creative journey.
 </p>
 
-<a href="https://github.com/imannarita?tab=repositories">
-    <img
-        src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-082F34?style=for-the-badge&logo=github&logoColor=D9B96A"
-        alt="Explore my projects"
-    />
-</a>
-
-<br/>
-
-<sub>✿ Every creation begins with an idea ✿</sub>
-
-<br/>
+<p align="center">
+    <a href="https://github.com/imannarita?tab=repositories">
+        <img
+            src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-082F34?style=for-the-badge&logo=github&logoColor=D9B96A"
+            alt="Explore my projects"
+        />
+    </a>
+    <br/>
+    <sub>✿ Every creation begins with an idea ✿</sub>
+</p>
 
 <!-- BOTANICAL DIVIDER -->
 
@@ -245,11 +237,11 @@ Each one represents a new step in my creative journey.
 
 <h2>☾ &nbsp; Let your ideas bloom. &nbsp; ☽</h2>
 
-*Dream a little. Create a lot.*
-
-<sub>♡ Crafted with curiosity, creativity & a little magic ♡</sub>
-
-<br/>
+<p>
+    <em>Dream a little. Create a lot.</em>
+    <br/>
+    <sub>♡ Crafted with curiosity, creativity & a little magic ♡</sub>
+</p>
 
 <!-- ✧ BOTANICAL SIGNATURE FOOTER ✧ -->
 
